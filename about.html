@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - FoodieHub</title>
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 15px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+  
+    .about-hero {
+      height: 60vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('restaurant.jpg') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .about-hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    .about-hero p {
+      font-size: 1.3rem;
+    }
+
+    
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+      margin-top: 40px;
+    }
+
+    .about-text,
+    .about-image {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .about-text h3 {
+      color: #ff6347;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .about-text ul {
+      margin-top: 15px;
+      padding-left: 20px;
+    }
+
+    .about-text ul li {
+      margin-bottom: 10px;
+    }
+    .team-section {
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    .team-section h2 {
+      margin-bottom: 30px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .team-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .team-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .values {
+      margin-top: 60px;
+      background: #fff3ef;
+      padding: 40px;
+      border-radius: 10px;
+    }
+
+    .values h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .values-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .value-card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+
+    @media(max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .about-hero h2 {
+        font-size: 2.3rem;
+      }
+
+      .about-hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>FoodieHub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="about-hero">
+    <div>
+      <h2>About FoodieHub</h2>
+      <p>Passion, Flavor, and Excellence Since 2020</p>
+    </div>
+  </section>
+
+
+  <section class="container">
+    <div class="about-section">
+      <div class="about-text">
+        <h3>Our Story</h3>
+        <p>
+          FoodieHub began with one mission: to bring people together through unforgettable food experiences.
+          Since our founding in 2020, we have focused on quality ingredients, exceptional recipes, and a warm dining atmosphere.
+        </p>
+
+        <ul>
+          <li>Founded in 2020</li>
+          <li>Serving multiple cities</li>
+          <li>Fresh ingredients daily</li>
+          <li>Passionate culinary experts</li>
+        </ul>
+      </div>
+
+      <div class="about-image">
+        <img src="interior.webp" alt="FoodieHub Restaurant">
+      </div>
+    </div>
+
+
+    <div class="values">
+      <h2>Our Core Values</h2>
+      <div class="values-list">
+        <div class="value-card">
+          <h3>Quality</h3>
+          <p>Only the freshest ingredients and finest recipes.</p>
+        </div>
+
+        <div class="value-card">
+          <h3>Community</h3>
+          <p>Creating spaces where food connects people.</p>
+        </div>
+
+        <div class="value-card">
+          <h3>Innovation</h3>
+          <p>Modern flavors with timeless culinary traditions.</p>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="team-section">
+      <h2>Meet Our Team</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="chef1.jpg" alt="Chef 1">
+          <h3>Head Chef</h3>
+          <p>Master of flavor and culinary innovation.</p>
+        </div>
+
+        <div class="team-card">
+          <img src="chef2.jpg" alt="Chef 2">
+          <h3>Pastry Chef</h3>
+          <p>Crafting desserts that delight every guest.</p>
+        </div>
+
+        <div class="team-card">
+          <img src="chef3.jpg" alt="Chef 3">
+          <h3>Restaurant Manager</h3>
+          <p>Ensuring every dining experience is exceptional.</p>
+        </div>
+      </div>
+    </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 FoodieHub | Crafted with passion for food lovers</p>
+  </footer>
+
+</body>
+</html>

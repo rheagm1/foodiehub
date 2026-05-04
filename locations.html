@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locations - FoodieHub Bangalore</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    .location-hero {
+      height: 55vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('exterior.jpg') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .location-hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    .location-hero p {
+      font-size: 1.2rem;
+    }
+
+    .location-section {
+      margin-top: 50px;
+    }
+
+    .location-section h2 {
+      color: #ff6347;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #ff6347;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .location-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .location-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .location-card h3 {
+      color: #ff6347;
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    .location-card ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .map-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: #ff6347;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .map-link:hover {
+      text-decoration: underline;
+    }
+
+    .map-section {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .map-section img {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .delivery-info {
+      margin-top: 50px;
+      background: #fff3ef;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .delivery-info h2 {
+      color: #ff6347;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    @media(max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .location-hero h2 {
+        font-size: 2.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>FoodieHub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="location-hero">
+    <div>
+      <h2>FoodieHub Bangalore Locations</h2>
+      <p>Find us across Bengaluru’s favorite neighborhoods</p>
+    </div>
+  </section>
+
+  <section class="container">
+
+    <div class="location-section">
+      <h2>Indiranagar Branch</h2>
+      <div class="location-grid">
+        <div class="location-card">
+          <h3>100 Feet Road, Indiranagar</h3>
+          <p>Located in Bangalore’s premium dining district, perfect for upscale dining and quick access.</p>
+          <ul>
+            <li>Open: 10 AM - 11 PM</li>
+            <li>Dine-In & Delivery</li>
+            <li>Parking Available</li>
+          </ul>
+          <a class="map-link" href="https://maps.google.com/?q=100+Feet+Road+Indiranagar+Bangalore" target="_blank">View on Google Maps</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="location-section">
+      <h2>Koramangala Branch</h2>
+      <div class="location-grid">
+        <div class="location-card">
+          <h3>5th Block, Koramangala</h3>
+          <p>A lively branch ideal for students, professionals, and families in one of Bangalore’s busiest food hubs.</p>
+          <ul>
+            <li>Open: 11 AM - 12 AM</li>
+            <li>Live Music Weekends</li>
+            <li>Outdoor Seating</li>
+          </ul>
+          <a class="map-link" href="https://maps.google.com/?q=5th+Block+Koramangala+Bangalore" target="_blank">View on Google Maps</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="location-section">
+      <h2>Whitefield Branch</h2>
+      <div class="location-grid">
+        <div class="location-card">
+          <h3>ITPL Main Road, Whitefield</h3>
+          <p>Designed for Bangalore’s tech community with convenient office lunch and dinner experiences.</p>
+          <ul>
+            <li>Open: 9 AM - 11 PM</li>
+            <li>Corporate Catering</li>
+            <li>Valet Parking</li>
+          </ul>
+          <a class="map-link" href="https://maps.google.com/?q=ITPL+Main+Road+Whitefield+Bangalore" target="_blank">View on Google Maps</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <h2>Bangalore Coverage Map</h2>
+      <p>Explore our branches across Bengaluru</p>
+      <img src="map.jpg" alt="Bangalore Map">
+      <p>
+        <a class="map-link" href="https://maps.google.com/?q=Bangalore" target="_blank">Open Full Bangalore Map</a>
+      </p>
+    </div>
+
+    <div class="delivery-info">
+      <h2>Delivery Across Bangalore</h2>
+      <p>
+        FoodieHub offers fast delivery in Indiranagar, Koramangala, Whitefield,
+        MG Road, HSR Layout, and surrounding Bangalore neighborhoods.
+      </p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2026 FoodieHub Bangalore | Serving Bengaluru with flavor |
+      <a href="https://maps.google.com/?q=Bangalore" target="_blank">Explore Bangalore</a>
+    </p>
+  </footer>
+
+</body>
+</html>
